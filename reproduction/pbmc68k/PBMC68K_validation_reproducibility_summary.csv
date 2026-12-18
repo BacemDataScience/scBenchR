@@ -1,0 +1,6 @@
+Workers,Workers_num,Repeats,Marker_rows_min,Marker_rows_max,Significant_rows_min,Significant_rows_max,Unique_signature_hashes
+1,1,5,35522,35522,24054,24054,1
+2,2,5,35522,35522,24054,24054,1
+4,4,5,35522,35522,24054,24054,1
+6,6,5,35522,35522,24054,24054,1
+8,8,5,35522,35522,24054,24054,1

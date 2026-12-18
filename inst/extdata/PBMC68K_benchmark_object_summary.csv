@@ -1,0 +1,2 @@
+Dataset,Object_type,Cells,Genes,Clusters,Default_assay,Variable_features,PCA_dimensions,Cluster_resolution,Object_size_GB_in_memory,Benchmark_stage,Notes
+PBMC68K_10x_Fresh_Donor_A,External_large_validation_object,68512,32738,16,RNA,2000,30,0.5,1.982,FindAllMarkers_only,Preprocessing excluded from marker-detection runtime benchmark

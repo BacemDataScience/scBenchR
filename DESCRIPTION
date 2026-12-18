@@ -1,29 +1,16 @@
 Package: scBenchR
 Title: System-Aware Benchmarking for Seurat v5 scRNA-seq Workflows on Windows
-Version: 0.0.2
-Authors@R:
-    person("Bacem", "Saada",
-           email = "basssoum@gmail.com",
-           role = c("aut", "cre"))
-Description: Tools to run reproducible benchmarking of Seurat v5 scRNA-seq workflows
-    on Windows, including serial pipeline timing, marker detection benchmarking under
-    multisession execution, RPCA-based integration diagnostics, and generation of
-    paper-ready summary tables and figures.
+Version: 1.0.0
+Authors@R: person("Bacem", "Saada", email = "basssoum@gmail.com", role = c("aut", "cre"))
+Description: Tools for repeated system-aware benchmarking of Seurat v5 marker detection on
+          Windows. Includes runtime summaries, empirical worker selection, marker-output
+          signatures, real study examples and diagnostic reporting alongside legacy workflow
+          functions.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
-Depends:
-    R (>= 4.2.0)
-Imports:
-    Seurat,
-    SeuratObject,
-    data.table,
-    Matrix,
-    future,
-    future.apply
-Suggests:
-    ggplot2,
-    patchwork,
-    scales,
-    testthat
+Depends: R (>= 4.2.0)
+Imports: Seurat (>= 5.0.0), SeuratObject (>= 5.0.0), data.table, Matrix, future, future.apply,
+          parallelly, stats, utils, graphics, grDevices, tools
+Suggests: ggplot2, patchwork, scales, testthat
