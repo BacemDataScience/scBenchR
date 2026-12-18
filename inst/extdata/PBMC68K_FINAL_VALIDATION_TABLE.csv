@@ -1,0 +1,6 @@
+Dataset,Cells,Genes,Clusters,Workers,Repeats,Median_runtime_seconds,Median_runtime_minutes,Bootstrap_95CI_lower_min,Bootstrap_95CI_upper_min,IQR_runtime_minutes,CV_percent,Speedup_vs_1_worker,Parallel_efficiency_percent,Runtime_reduction_percent,Cells_per_minute,Parent_peak_RAM_MiB,Positive_marker_rows,Significant_marker_rows
+PBMC68K_10x_Fresh_Donor_A,68512,32738,16,1,5,3926.14,65.44,65.1,68.78,0.324,2.386,1,100,0,1047.01,4587.5,35522,24054
+PBMC68K_10x_Fresh_Donor_A,68512,32738,16,2,5,1788.95,29.82,29.52,30.9,0.583,1.868,2.195,109.73,54.43,2297.84,4588.1,35522,24054
+PBMC68K_10x_Fresh_Donor_A,68512,32738,16,4,5,1146.18,19.1,19.05,19.14,0.072,0.21,3.425,85.64,70.81,3586.45,4588.1,35522,24054
+PBMC68K_10x_Fresh_Donor_A,68512,32738,16,6,5,1006.22,16.77,16.6,17.09,0.385,1.337,3.902,65.03,74.37,4085.3,4588.1,35522,24054
+PBMC68K_10x_Fresh_Donor_A,68512,32738,16,8,5,1036.82,17.28,16.96,17.61,0.158,1.384,3.787,47.33,73.59,3964.74,4588.1,35522,24054

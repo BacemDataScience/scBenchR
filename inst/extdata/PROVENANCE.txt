@@ -1,0 +1,6 @@
+pdac_raw_75_runs.csv: byte-identical copy of marker_runtime_final_REVISED.csv supplied by author; 75 recorded successes. Contains original timestamps and parent-process Peak_RAM_MB field; not aggregate memory.
+pdac_reference_corrected_summary.csv: derived from the above raw file with exact enumeration of all 3125 bootstrap samples per group, inverse empirical CDF (type 1), Python independent numerical calculation; not new experiments.
+PBMC68K_FINAL_VALIDATION_TABLE.csv: author-supplied observed 5-row final aggregate (25 runs in total). No fabricated replicates.
+PBMC68K_worker_runtime_statistics.csv: author-supplied observed original test output.
+PBMC68K_dataset_QC_summary.csv and PBMC68K_benchmark_object_summary.csv: author-supplied QC and object metadata.
+Dataset matrices remain at their public sources (see docs/03-reproduce-study.md). Original PBMC replicate CSV and historical environment files are retained in the GitHub reproduction archive.

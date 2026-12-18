@@ -1,0 +1,6 @@
+"source","destination","status","md5"
+"pbmc68k_validation/03_benchmark/PBMC68K_raw_runtime_results.csv","pbmc68k/original_outputs/PBMC68K_raw_runtime_results.csv","COPIED_VERIFY_CONTENT","6bbf611e499049599b63bf6ab3c16d6f"
+"pbmc68k_validation/05_logs/sessionInfo.txt","pbmc68k/original_outputs/sessionInfo_benchmark.txt","COPIED_VERIFY_CONTENT","9a3b664fa0b244c0ca05f06f60e61bd0"
+"pbmc68k_validation/09_FINAL_PBMC68K_VALIDATION/logs/sessionInfo_postprocessing.txt","pbmc68k/original_outputs/sessionInfo_postprocessing.txt","COPIED_VERIFY_CONTENT","8d43020bac25e7d04ea10bc0e4317bf1"
+"revision_benchmark/00_environment/session_info.txt","pdac/original_outputs/session_info_benchmark.txt","COPIED_VERIFY_CONTENT","6fac74c80c358604ee22b28756b12fff"
+"revision_benchmark/08_manuscript_ready_REVISED/Session_information_statistics_figures_REVISED.txt","pdac/original_outputs/Session_information_statistics_figures_REVISED.txt","COPIED_VERIFY_CONTENT","0b55289aa9b46f700cc4cb850cb65110"

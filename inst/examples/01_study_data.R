@@ -1,0 +1,8 @@
+library(scBenchR)
+raw <- scbenchr_study_data("pdac")
+s <- scbenchr_summarise_v1(raw, expected_repeats = 5)
+print(s)
+print(scbenchr_recommend_v1(s))
+print(scbenchr_compare_v1(raw, 5))
+print(scbenchr_study_data("pbmc68k"))
+scbenchr_report_v1(s, tempfile("scBenchR_study_report_"))

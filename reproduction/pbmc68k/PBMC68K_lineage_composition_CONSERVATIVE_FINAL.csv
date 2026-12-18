@@ -1,0 +1,13 @@
+final_broad_lineage,Cells,Percent
+T cells,32594,47.574147594582
+T cells with regulatory-associated signature,14120,20.6095282578234
+NK / cytotoxic,11117,16.2263545072396
+B cells,3874,5.65448388603456
+Classical monocytes,2223,3.2446870621205
+FCGR3A+ monocytes,1840,2.68566090611864
+T-like / unresolved,1229,1.79384633348902
+Dendritic cells,626,0.913708547407753
+Unresolved rare cluster,356,0.519617001401214
+Cycling cells,241,0.3517631947688
+Platelets,228,0.332788416627744
+CD34+ progenitor-like,64,0.0934142923867352
