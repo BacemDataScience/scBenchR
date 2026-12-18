@@ -1,6 +1,6 @@
 # scBenchR 1.0.0 — system-aware Seurat benchmarking
 
-**Release candidate** | R ≥ 4.2 | Seurat v5 | Windows multisession | MIT
+**Version 1.0.0** | R ≥ 4.2 | Seurat v5 | Windows multisession | MIT
 
 Select worker settings using measured performance, not the assumption that more workers are always faster. scBenchR benchmarks a prepared Seurat object, records repeated marker-detection runs and evaluates runtime scaling and output consistency. The 1.0 interface complements the existing `scbenchr_*` functions; it does not replace the historical analysis used in our manuscript.
 
@@ -23,7 +23,7 @@ remotes::install_github("BacemDataScience/scBenchR@v1.0.0")
 library(scBenchR)
 ```
 
-Before tagging, install the reviewed local package with `remotes::install_local("path/to/scBenchR", dependencies = TRUE)`. The release candidate is not yet a published tag. Seurat and SeuratObject >= 5 are required by the new interface.
+Before tagging, install the reviewed local package with `remotes::install_local("path/to/scBenchR", dependencies = TRUE)`. Seurat and SeuratObject >= 5 are required by the new interface.
 
 ## Quick start: genuine data from our PDAC benchmark
 

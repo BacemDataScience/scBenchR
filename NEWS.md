@@ -1,4 +1,4 @@
-# scBenchR 1.0.0 (release candidate)
+# scBenchR 1.0.0
 
 ## Added
 
